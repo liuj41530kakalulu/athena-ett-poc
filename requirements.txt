@@ -1,0 +1,10 @@
+# 要件: 写仓库的 README.md，用日语，内容包括概要、目录结构、运行方法、requirements.txt，以及 AI 使用说明。AI 使用说明写：使用了 Claude（模型：Claude Opus），选择理由是代码能力强；用中文下指令，要件注释里中文原文和日语译文并列。
+#   日本語訳: リポジトリの README.md を日本語で作成してください。概要・ディレクトリ構成・実行方法・requirements.txt、AI 利用について記載します。AI 利用については「Claude（モデル: Claude Opus）を使用。選定理由はコーディング能力が高いため。指示は中国語で行い、要件コメントには原文と日本語訳を併記」と書いてください。
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+pillow==13.0.0
+pytest==9.1.1
+python-pptx==1.0.2
+scikit-learn==1.9.1
